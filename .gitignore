@@ -1,0 +1,5 @@
+.venv
+.vscode
+test*
+input*
+__pycache__
